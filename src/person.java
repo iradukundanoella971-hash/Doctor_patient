@@ -16,5 +16,6 @@ abstract class Person {
         return age;
     }
 
+    // 🔥 THIS IS THE IMPORTANT PART
     abstract void displayInfo();
 }
