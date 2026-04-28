@@ -1,5 +1,4 @@
-abstract class Person {
-
+public abstract class Person {
     private String name;
     private int age;
 
@@ -8,14 +7,8 @@ abstract class Person {
         this.age = age;
     }
 
-    public String getName() {
-        return name;
-    }
+    public String getName() { return name; }
+    public int getAge() { return age; }
 
-    public int getAge() {
-        return age;
-    }
-
-    // 🔥 THIS IS THE IMPORTANT PART
     abstract void displayInfo();
 }

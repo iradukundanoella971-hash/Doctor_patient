@@ -1,27 +1,21 @@
 public class Appointment {
-
     private Doctor doctor;
     private Patient patient;
-    private String date;
+    private String time;
 
-    public Appointment(Doctor doctor, Patient patient, String date) {
-
-        if (doctor == null) {
-            throw new InsufficientDoctorException("No doctor assigned!");
-        }
-
-        if (patient == null) {
-            throw new InvalidDataException("Patient cannot be null");
-        }
-
+    public Appointment(Doctor doctor, Patient patient, String time) {
         this.doctor = doctor;
         this.patient = patient;
-        this.date = date;
+        this.time = time;
     }
 
+    public String getTime() { return time; }
+    public Patient getPatient() { return patient; }
+    public Doctor getDoctor() { return doctor; }
+
     public void showAppointment() {
-        System.out.println("Appointment on " + date);
-        System.out.println("Doctor: " + doctor.getName());
-        System.out.println("Patient: " + patient.getName());
+        System.out.println(" Time: " + time);
+        System.out.println(" Doctor: " + doctor.getName());
+        System.out.println(" Patient: " + patient.getName());
     }
 }
